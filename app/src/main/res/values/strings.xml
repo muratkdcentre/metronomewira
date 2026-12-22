@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MixMetronome</string>
+    <string name="subtitle">Mix bareng YouTube • Background Ready</string>
+    <string name="notif_channel_name">MixMetronome Playback</string>
+    <string name="notif_channel_desc">Kontrol metronome di latar belakang bersama YouTube</string>
+    <string name="btn_start">MULAI</string>
+    <string name="btn_pause">JEDA</string>
+    <string name="btn_resume">LANJUT</string>
+    <string name="btn_stop">STOP</string>
+    <string name="btn_tap">TAP</string>
+    <string name="label_volume">Volume Metronome (Independen)</string>
+    <string name="label_boost">Boost di Atas YouTube</string>
+    <string name="label_accent">Aksen Ketukan 1</string>
+    <string name="label_vibrate">Getar Halus</string>
+    <string name="label_sound">Karakter Suara</string>
+    <string name="label_signature">Ketukan / Birama</string>
+    <string name="label_subdivision">Subdivisi</string>
+    <string name="label_battery_btn">Atur Baterai: Tanpa Batas</string>
+    <string name="label_notif_btn">Izinkan Notifikasi Kontrol</string>
+    <string name="tip_youtube">Tidak mengambil AudioFocus — YouTube tetap jalan tanpa pause dan volume metronome bisa diatur terpisah lewat slider atau panel notifikasi.</string>
+</resources>
